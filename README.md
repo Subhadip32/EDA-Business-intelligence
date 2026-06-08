@@ -4,6 +4,7 @@
 **Data source:** Single `orders` table (7 columns: order_id, user_id, order_date, product_id, quantity, revenue, discount)  
 **Time period:** January – June 2026  
 **Total revenue:** $9,069  
+**Small tested file**
 
 ---
 
