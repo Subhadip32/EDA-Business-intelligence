@@ -30,7 +30,7 @@ All queries are in the `/sql_queries` folder. Below is a summary:
 | # | Question | SQL Feature |
 |---|----------|--------------|
 | 1 | Top 5 product IDs by revenue | `GROUP BY`, `SUM`, `ORDER BY DESC` |
-| 2 | Monthly revenue trend | `strftime`, aggregation |
+| 2 | Monthly revenue trend | `str_to_date`, aggregation |
 | 3 | Average order value (AOV) by month | `AVG`, `GROUP BY` |
 | 4 | Revenue distribution by discount level | `GROUP BY discount` |
 | 5 | Month‑over‑month revenue growth | CTE + `LAG()` window function |
